@@ -1,5 +1,4 @@
 # CodeAlpha_HotelReservationSystem
-# CodeAlpha_HotelReservationSystem
 
 CodeAlpha Java Programming Internship, **Task 4: Hotel Reservation System**.
 
@@ -34,6 +33,6 @@ java -cp out Main
 Dates are entered as `YYYY-MM-DD`. The `data/` folder is created automatically.
 
 ## Author
-[@anamika-y](https://github.com/anamika-y), CodeAlpha Java Programming Intern
+[anku2622](https://github.com/anku2622), CodeAlpha Java Programming Intern
 
-Repository: https://github.com/anamika-y/CodeAlpha_HotelReservationSystem
+Repository: https://github.com/anku2622/CodeAlpha_HotelReservationSystem
